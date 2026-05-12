@@ -1,4 +1,4 @@
-#  
+#  Experience anime card collection like never before with anime card collection Script hidden, the #1 Script. Includes auto-farm and auto-collect for
 
 
 
